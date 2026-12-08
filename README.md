@@ -33,9 +33,4 @@ Use the following 3×3 key matrix (entered row by row):
 - **Padding:** The letter Z is used for padding. Since Z is not used by the encoding scheme, padding can be removed safely.
 - **Header:** The word `EXAM` is encrypted together with the message to help detect an incorrect key.
 
-## Common Questions
 
-- **Why must the key matrix be invertible?** Because decryption requires the inverse of the key matrix.
-- **What is a weakness of the Hill cipher?** It is a linear cipher and is vulnerable to known-plaintext attacks. The known `EXAM` header also reveals a portion of the plaintext structure.
-- **How is the key shared?** It should be shared through a separate communication channel from the encrypted file.
-- **How could the system be improved?** Use AES for encryption, RSA for key exchange, and password hashing for login authentication.
